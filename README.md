@@ -1,124 +1,165 @@
-<!-- Header: wave + typing (theme: #58bc82) -->
+<div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=58bc82&height=180&section=header&text=nynynakazawa&fontSize=48&fontColor=ffffff)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:22c55e,100:a3e635&height=220&section=header&text=nynynakazawa&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Business%20%C3%97%20Tech%20Engineer&descAlignY=58&descSize=20" alt="nynynakazawa - Business × Tech Engineer" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58BC82&center=true&vCenter=true&width=720&lines=Full-stack+Engineer;Startup+%2F+Research+%2F+Venture+Dev;AR+%2F+LLM+%2F+Mobile+%2F+Web;Open+to+Collaboration+%26+Internships" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=16A34A&center=true&vCenter=true&width=820&lines=Full-stack+Engineer;Startup+CTO+%2F+Researcher;AI+%2F+AR+%2F+Mobile+%2F+Web;Building+products+that+ship" alt="Full-stack Engineer, Startup CTO, Researcher, AI AR Mobile Web" />
 
-## 👋 About
+<br />
 
-- Business × Tech Engineer / Student CTO ビジネス要件定義から実装, 運用までを一気通貫で手掛ける「事業を創るエンジニア」です。
-- 起業 / 研究 / ベンチャー企業での技術開発 / 個人開発 / インターンに注力
-- 強み: フロントエンドからバックエンド, インフラまで一気通貫で設計・実装し, 技術要素を効率的かつ美しく融合
-- 関心: AR/XR, LLM組込（OpenAI/Gemini）, モバイル × Web (TypeScript/React系), ネイティブアプリケーション, リアルタイム信号処理
+<a href="https://nynynakazawa.github.io/nynynakazawa/"><img src="https://img.shields.io/badge/Portfolio-nynynakazawa.github.io-16a34a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/nynynakazawa?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_all-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
-## 🚀 Featured
+</div>
 
-- 2024/2~現在: 株式会社ブランド高知 技術責任者
+## About
 
-  - MUGEN POCKET（スマホAR/XRのプロダクト/事業サイト）システム開発/CG制作/サイト作成
-  - 🌏 大阪・関西万博（2025）出展プロジェクト 地方自治体（高知県等）と連携し, 企画から開発・現地導入までを技術責任者としてリード。 観光地での実運用に耐えうる堅牢性と, 一般ユーザー（非テック層）でも使えるUI/UXを実現。
-  - Link: https://mugenpocket.com
-  - PHP, JavaScript, MySQL, AR, XR, NFC, 3Dスキャン/モデリング, Blender, Model-Viewer
-- 2024/4~現在: 青山学院大学大学院 生体センシング研究室
+青山学院大学大学院 理工学研究科 電気電子工学系 修士2年。合同会社ジダイノベーションCTO。
 
-  - 🎓 4度の学会発表（うち1回は国際学会） 独自開発した生体信号処理アルゴリズムと, 既存スマートフォンで動作する高い汎用性が評価され, 国内・国際学会で成果を発表。研究開発から論文執筆, 登壇発表までを一貫して主導。
-  - RealTime-IBI-BP（Androidアプリ / PPGベースのIBI・血圧推定・心拍同期音楽/強化学習フィードバック）単独開発
-  - Repo: [RealTime-IBI-BP](https://github.com/nynynakazawa/RealTime-IBI-BP)
-  - AndroidStudio, Java, CameraX API, リアルタイム信号処理, MPAndroidChart, Midi, HapticEngine, TFLite, DQN
-  - 心拍誤差 2.95% / 血圧誤差 約±10mmHg (エッジケースを除く)
-- 2025/6~現在: 合同会社ジダイノベーション 学生起業 最高技術責任者
+ビジネス要件の整理から、技術選定、アーキテクチャ設計、Web・モバイル実装、インフラ構築、運用改善まで一気通貫で担当するフルスタックエンジニアです。起業、研究、事業開発、インターンを並行し、技術を「事業として成立する形」まで落とし込むことを強みとしています。
 
-  - 🚀 現役大学生4名による多角的事業展開。「学生視点」を強みに, 学生だからこそできる事業を創出。CTOとして技術戦略から設計, 実装までをリード。
-  - Zidainnovation 公式HP サイト作成
+主な領域は、AI／LLM組み込み、Web・モバイルアプリ、AR/XR、リアルタイム信号処理、生体センシング、業務自動化です。野村総合研究所のDXエキスパートコースを経て採用され、2027年入社予定です。
 
-    - Link(企業HP): https://zidainnovation.tokyo
-  - TokyoIntern (学生向け長期インターンマッチング/支援サービス) システム/Webアプリ開発
+## Featured Work
 
-    - リアルタイムチャット, 自動面談/進捗管理, LLMによるES自動添削システム, プラットフォーム連携の完全自動公式Lineなどを開発
-    - Link(提供サービス): https://tokyointern.com
-    - Repo(非公開): [TokyoIntern](https://github.com/nynynakazawa/TokyoIntern)
-    - Architecture: Next.js (Front) -> Firebase (Auth/DB) -> Cloud Functions (Logic) -> OpenAI API / Line API
-    - Next.js, TypeScript, Nodejs, Firebase, MUI, OpenAI API, Line Developer API, Resend, Tailwindcss
-  - 学割メシ (学生向け学割グルメマップ/クーポンアプリ) システム/Web・ネイティブアプリ開発
+<table>
+<tr>
+<td width="50%" valign="top">
 
-    - Google Mapsを用いた現在地周辺の店舗検索, デジタルクーポン発行・利用, 店舗オーナー向け管理画面, メール認証システムなどを開発
-    - Link(提供サービス): https://gakuwarimesi.com / [iOS App](https://apps.apple.com/jp/app/%E5%AD%A6%E5%89%B2%E3%83%A1%E3%82%B7/id6757522070)
-    - Repo(非公開): [gakuwari_mesi](https://github.com/nynynakazawa/gakuwari_mesi)
-    - Architecture: Expo/React Native (App) -> Firebase (Auth/DB) -> Google Maps API -> Cloud Functions
-    - Expo, React Native, TypeScript, Firebase, Google Maps API, Resend, Tailwindcss, Zustand, Zod
+### MUGEN POCKET / Expo 2025
 
-## 📜 今までの経歴
+株式会社ブランド高知の技術責任者として、スマホAR/XRプロダクトの企画、システム開発、CG制作、Webサイト制作、現地導入をリード。高知県などの地方自治体と連携し、大阪・関西万博2025の出展プロジェクトとして展開しました。
 
-- 2021/09~2023/03: 青山個別（屋号） 学生起業/共同代表
+`PHP` `JavaScript` `MySQL` `WebAR` `NFC` `Blender`
 
-  - 完全フレックスでSNSでいつでもやり取りできる塾
-  - PHP, MySQL, JavaScript, LINE連携
-- 2023/09~2025/03: Kanpai（屋号） 学生起業/共同代表/技術統括
+[Service](https://mugenpocket.com)
 
-  - SaborenaAI（フードデリバリー効率化SaaS）
-  - Repo: [SaborenaAI](https://github.com/nynynakazawa/SaborenaAI)
-  - React Native(Expo), TypeScript, Firebase, Nodejs, GPS, MUI
+</td>
+<td width="50%" valign="top">
 
-## 🏢 Intern
+### 学割メシ
 
-- 2025/08: 🏆GMO - チーム形式ハッカソンで「ConohaForGame」ゲームサーバーコントロールパネルを開発し優勝 — [Repo](https://github.com/nynynakazawa/GMO_Team_B) - [Link(環境変数削除済)](https://gmo-team-b.vercel.app)
-- 2025/09: CyberAgent — チーム形式ハッカソンでGOでの広告配信サーバー開発およびAWSでのインフラ構築を経験
-- 2025/09: KDDI — 営業職志望のチームメイトと共同でソリューションエンジニアとして技術的観点を活かしたソリューション構築を経験
-- 2025/12: 野村総合研究所 — DXエキスパートコース MaaS×マッチングアプリのプロダクトをReact+ViteとPythonで開発。バックエンドはAWSを使用。データ分析を含む課題分析, 企画, 要件定義, 開発, 発表までを一気通貫で経験
-- And More ...
+大学生向け学割グルメマップ／クーポンアプリ。CTOとして技術戦略、設計、開発、インフラ、事業・営業面まで関与し、2026年7月時点でダウンロード5,000超、学生認証1,000超まで成長しました。
 
-## 🛠 Tech Stack
+`Expo` `React Native` `TypeScript` `Firebase` `Google Cloud` `Vercel`
 
-<!-- main stacks -->
+[Service](https://gakuwarimesi.com) · [iOS App](https://apps.apple.com/jp/app/%E5%AD%A6%E5%89%B2%E3%83%A1%E3%82%B7/id6757522070)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,firebase,java,php,python,html,css,tailwind,androidstudio,git,blender,mysql" />
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<!-- extras / badges -->
+### トウキョウインターン
 
-<p>
-  <img src="https://img.shields.io/badge/Mobile-React%20Native-61DAFB?logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/iOS-Xcode-147EFB?logo=xcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLM-OpenAI-412991?logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLM-Gemini-1A73E8?logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Email-Resend-00A2FF?logo=resend&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-Supabase-3ECF8E?logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/UI-MUI-0081CB?logo=mui&logoColor=white" />
-  <img src="https://img.shields.io/badge/ML-TensorFlow-FF6F00?logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebAR-model--viewer-00BFA5" />
-  <img src="https://img.shields.io/badge/NFC-Near%20Field%20Communication-000000" />
-  <img src="https://img.shields.io/badge/CAD-Fusion%20360-FE6E00?logo=autodesk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apple%20Developer-Enrolled-000000?logo=apple&logoColor=white" />
-</p>
+学生と企業をつなぐ長期インターンマッチング／支援サービス。リアルタイムチャット、面談・進捗管理、LLMによるES添削、LINE連携による自動案内を開発し、事業モデル転換から事業譲渡まで進めました。
 
-## 📊 Stats
+`Next.js` `TypeScript` `Firebase` `Cloud Functions` `OpenAI API` `LINE API`
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=nynynakazawa&show_icons=true&hide_border=true&bg_color=00000000&theme=merko" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nynynakazawa&layout=compact&hide_border=true&hide=jupyter%20notebook&bg_color=00000000&theme=merko" height="150" />
-</p>
-<p>
-  <img src="https://streak-stats.demolab.com?user=nynynakazawa&theme=transparent&hide_border=true" height="180" />
-</p>
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=nynynakazawa&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" />
-</p>
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nynynakazawa&bg_color=transparent&color=58bc82&line=58bc82&point=58bc82&area=true&hide_border=true" />
-</p>
+[Service](https://tokyointern.com)
 
-## ✉️ Contact
+</td>
+<td width="50%" valign="top">
 
-<p>
-  <a href="mailto:nynynakazawa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nynynakazawa%40gmail.com-58bc82?style=for-the-badge&labelColor=707070" />
-  </a>
-</p>
+### Biosensing Research
 
-<!-- Footer wave -->
+スマートフォンのカメラを用いた非侵襲的な生体情報計測を研究。指尖PPG／顔面rPPGから心拍、IBI、血圧関連指標を推定するアルゴリズムとリアルタイムモバイルアプリを開発しています。
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=58bc82&height=120&section=footer)
+ECBIOS 2026 Best Paper Award受賞。
+
+`Android` `Java` `CameraX` `iOS` `Swift` `Signal Processing` `TFLite`
+
+[RealTime-IBI-BP](https://github.com/nynynakazawa/RealTime-IBI-BP) · [iOS](https://github.com/nynynakazawa/VITA-Realtime-HR-BP-iOS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Bindery
+
+Claude Code、Codexなど複数のコーディングエージェントで、開発判断やプロジェクト文脈を共有するためのOSS。Markdownを正本とし、SQLite／FTS5、埋め込み検索、MCP、暗号化Git同期を組み合わせました。
+
+`Python` `SQLite` `FTS5` `FastEmbed` `MCP` `Git Sync`
+
+[Repository](https://github.com/nynynakazawa/bindery)
+
+</td>
+<td width="50%" valign="top">
+
+### Map Diagnosis / Corporate Site
+
+企業サイトと店舗向けGoogleマップ診断機能を開発。診断結果の生成、AIによる質問回答、申し込み導線、CRM連携、レポート生成を一つのWebサービスとして構築しました。
+
+`Next.js` `TypeScript` `Vercel` `Firebase` `External APIs`
+
+[Service](https://zidainnovation.tokyo)
+
+</td>
+</tr>
+</table>
+
+## Experience
+
+- **2025/06–Present** — 合同会社ジダイノベーション CTO。学割メシ、トウキョウインターン、マップ診断などの技術戦略、設計、開発、インフラ、運用を担当。
+- **2024/02–Present** — 株式会社ブランド高知 技術責任者。MUGEN POCKETと大阪・関西万博2025出展プロジェクトをリード。
+- **2024/04–Present** — 青山学院大学大学院 生体センシング研究。PPG／rPPGによる心拍・血圧関連指標推定、学会発表、論文執筆。
+- **2025/12** — 野村総合研究所 DXエキスパートコース。MaaS×マッチングアプリをReact／Vite、Python、AWSで開発。
+- **2025/09** — CyberAgent ハッカソン。Goによる広告配信サーバーとAWSインフラ構築。
+- **2025/09** — KDDI ソリューションエンジニアとして、営業職志望のチームメイトと共同で提案を構築。
+- **2025/08** — GMO ハッカソン優勝。「ConoHa for Game」ゲームサーバーコントロールパネルを開発。
+- **2023/09–2025/03** — Kanpai 共同代表／技術統括。SaborenaAIなどの企画・開発。
+- **2021/09–2023/03** — 青山個別 共同代表。学習支援サービスの企画・開発・運営。
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,java,swift,php,go,firebase,gcp,aws,vercel,mysql,sqlite,git,github,blender,tailwind&perline=10" alt="TypeScript JavaScript React Next.js Node.js Python Java Swift PHP Go Firebase Google Cloud AWS Vercel MySQL SQLite Git GitHub Blender Tailwind CSS" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/Mobile-React_Native_/_Expo-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native Expo" />
+<img src="https://img.shields.io/badge/AI-LLM_Integration-412991?style=flat-square&logo=openai&logoColor=white" alt="LLM Integration" />
+<img src="https://img.shields.io/badge/AI-MCP_/_Agents-111827?style=flat-square" alt="MCP Agents" />
+<img src="https://img.shields.io/badge/AR-WebAR_/_NFC-00BFA5?style=flat-square" alt="WebAR NFC" />
+<img src="https://img.shields.io/badge/Research-PPG_/_rPPG-16A34A?style=flat-square" alt="PPG rPPG" />
+<img src="https://img.shields.io/badge/Backend-Cloud_Functions-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Cloud Functions" />
+
+</div>
+
+## What I Build
+
+- LP／Webサイトの企画、構成、実装
+- Webアプリ、業務システム、管理画面の要件定義・開発
+- iOS／Androidアプリ開発
+- AIチャット、文書整理、問い合わせ対応、業務自動化のLLM組み込み
+- Firebase／Google Cloud／Vercel／AWSを用いた小〜中規模サービスの構築
+- 既存サービスの技術調査、改善提案、プロトタイプ開発
+- AR/XR、NFC、位置情報、地図連携を伴うプロダクト開発
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=nynynakazawa&show_icons=true&hide_border=true&bg_color=00000000&title_color=16a34a&icon_color=16a34a&text_color=374151" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nynynakazawa&layout=compact&hide_border=true&bg_color=00000000&title_color=16a34a&text_color=374151&hide=jupyter%20notebook" height="165" alt="Top Languages" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nynynakazawa&bg_color=00000000&color=16a34a&line=22c55e&point=0f766e&area=true&hide_border=true" alt="GitHub Activity Graph" />
+
+</div>
+
+<div align="center">
+
+### Building products that ship.
+
+<a href="https://nynynakazawa.github.io/nynynakazawa/">Portfolio</a> ·
+<a href="https://github.com/nynynakazawa/bindery">Bindery</a> ·
+<a href="https://gakuwarimesi.com">学割メシ</a> ·
+<a href="https://tokyointern.com">トウキョウインターン</a> ·
+<a href="https://mugenpocket.com">MUGEN POCKET</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a3e635,50:22c55e,100:0f766e&height=110&section=footer" alt="" />
+
+</div>
