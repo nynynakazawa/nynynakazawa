@@ -683,12 +683,14 @@ function phrase(){
   $$('.wrap p,.facts dt,.facts dd,figcaption,h3,th,.tl b,.stage li,.base').forEach(function(e){
     var w=doc.createTreeWalker(e.matches('p,figcaption')?e:doc.createElement('i'),NodeFilter.SHOW_TEXT),n; // 本文では「Claude Code」のような英語の名前は途中で割らない
     while(n=w.nextNode())n.data=n.data.replace(/([A-Za-z]) (?=[A-Za-z0-9])/g,'$1\u00a0');
-    p.applyToElement(e);
+    p.applyToElement(e);e.normalize();
     $$('wbr',e).forEach(function(b){                            // 「／」を行頭に送らず、「大阪・関西」「AI／LLM」も割らない
       var a=(b.previousSibling||{}).data||'',z=(b.nextSibling||{}).data||'';
       if(/^／[^A-Za-z]/.test(z))b.nextSibling.splitText(1).before(b);
       else if(/^[／・]/.test(z)||/・$/.test(a)||/[A-Za-z]／$/.test(a)&&/^[A-Za-z]/.test(z))b.remove();
     });
+    e.normalize();w=doc.createTreeWalker(e,NodeFilter.SHOW_TEXT);
+    while(n=w.nextNode())n.data=n.data.replace(/(.)／/g,'$1\u2060／');  // <wbr>が無くても折れるので、直前での改行を禁じる
   });
   measure();
 }
