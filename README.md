@@ -141,12 +141,11 @@ Claude Code、Codexなど複数のコーディングエージェントで、開�
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nynynakazawa&show_icons=true&hide_border=true&bg_color=00000000&title_color=16a34a&icon_color=16a34a&text_color=374151" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nynynakazawa&layout=compact&hide_border=true&bg_color=00000000&title_color=16a34a&text_color=374151&hide=jupyter%20notebook" height="165" alt="Top Languages" />
+<img src="https://ghchart.rshah.org/00a651/nynynakazawa" alt="GitHub Contribution Chart" />
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nynynakazawa&bg_color=00000000&color=16a34a&line=22c55e&point=0f766e&area=true&hide_border=true" alt="GitHub Activity Graph" />
+<img src="https://streak-stats.demolab.com?user=nynynakazawa&theme=default&hide_border=true&background=00000000&ring=00a651&fire=00a651&currStreakLabel=00a651" alt="GitHub Streak" />
 
 </div>
 
