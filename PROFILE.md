@@ -69,7 +69,7 @@ GitHub: https://github.com/nynynakazawa
 
 Claude Code、Codexなど複数のコーディングエージェントで、開発判断やプロジェクト文脈を共有するためのOSS。
 
-Markdownを正本とし、SQLite／FTS5、埋め込み検索、MCPを組み合わせて、必要な文脈だけをトークン予算内で取得できるようにした。暗号化Git同期、競合検出、単一ライター運用まで含めて設計・実装。
+記録の原本はMarkdownで残し、SQLite／FTS5、埋め込み検索、MCPを組み合わせて、必要な文脈だけをトークン予算内で取得できるようにした。暗号化Git同期、競合検出、単一ライター運用まで含めて設計・実装。
 
 - リポジトリ: https://github.com/nynynakazawa/bindery
 - 構成: Python、SQLite／FTS5、FastEmbed、sqlite-vec、MCP、Git同期、daemon
@@ -84,10 +84,10 @@ Markdownを正本とし、SQLite／FTS5、埋め込み検索、MCPを組み合�
 
 ## インターン・ハッカソン
 
-- 2025年12月 野村総合研究所 DXエキスパートコース: MaaS×マッチングアプリをReact／ViteとPythonで開発。AWSをバックエンドに、課題分析、企画、要件定義、開発、発表まで一気通貫で経験。
-- 2025年9月 CyberAgent: チーム形式ハッカソンでGoによる広告配信サーバー開発とAWSインフラ構築を経験。
-- 2025年9月 KDDI: 営業職志望のチームメイトと共同し、ソリューションエンジニアとして技術観点から提案を構築。
-- 2025年8月 GMO: チーム形式ハッカソンで「ConoHa for Game」ゲームサーバーコントロールパネルを開発し優勝。 https://github.com/nynynakazawa/GMO_Team_B
+- 2025年12月 野村総合研究所 DXエキスパートコース（インターン）: MaaS×マッチングアプリをReact／ViteとPythonで開発。AWSをバックエンドに、課題分析、企画、要件定義、開発、発表まで一気通貫で経験。
+- 2025年9月 CyberAgent インターン: チームで、Goによる広告配信サーバーの開発とAWSのインフラ構築に取り組んだ。
+- 2025年9月 KDDI インターン: ソリューションエンジニアとして、営業職志望のチームメイトと一緒に、技術面から提案を組み立てた。
+- 2025年8月 GMO ハッカソン優勝: チームで「ConoHa for Game」ゲームサーバーコントロールパネルを開発。 https://github.com/nynynakazawa/GMO_Team_B
 
 ## 技術スタック
 
@@ -113,7 +113,7 @@ WebAR、model-viewer、NFC、Blender、3Dスキャン／モデリング、Fusion
 
 ### 開発運用
 
-Git、GitHub、CI、Previewデプロイ、複数AIエージェントの役割分担、別モデル系統によるレビュー、検証可能な終状態での完了報告
+Git、GitHub、CI、Previewデプロイ、複数AIエージェントの役割分担、別モデル系統によるレビュー、動作を確かめてからの完了報告
 
 ## 強み
 
